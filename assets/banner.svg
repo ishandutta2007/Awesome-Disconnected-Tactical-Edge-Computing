@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#09111e"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="170" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="170;200;170" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Tactical Mesh Nodes & Links (Background) -->
+  <g stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.25" fill="none">
+    <line x1="90" y1="70" x2="210" y2="120"/>
+    <line x1="210" y1="120" x2="140" y2="250"/>
+    <line x1="1060" y1="70" x2="960" y2="130"/>
+    <line x1="960" y1="130" x2="1100" y2="240"/>
+  </g>
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="90" cy="70" r="4">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="210" cy="120" r="3.5">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="140" cy="250" r="4">
+      <animate attributeName="r" values="3;5.5;3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="70" r="4" fill="#10b981">
+      <animate attributeName="r" values="3;6;3" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="130" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="240" r="4" fill="#10b981">
+      <animate attributeName="r" values="3;5.5;3" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Text (Always on Top) -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="130" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Disconnected &amp; Tactical Edge Computing
+    </text>
+    <text x="600" y="175" font-size="18" font-weight="400" fill="#94a3b8">
+      Air-Gapped Kubernetes • DDIL Operations • Tactical Edge OS • Offline DevSecOps • Edge AI
+    </text>
+  </g>
+
+  <!-- Foreground Pills -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="290" y="210" width="140" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="360" y="230" fill="#38bdf8">Air-Gapped K8s</text>
+
+    <rect x="445" y="210" width="145" height="30" rx="15" fill="#0f172a" stroke="#10b981" stroke-width="1.2"/>
+    <text x="517" y="230" fill="#10b981">DDIL Resilient</text>
+
+    <rect x="605" y="210" width="145" height="30" rx="15" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="677" y="230" fill="#a78bfa">Immutable Edge OS</text>
+
+    <rect x="765" y="210" width="145" height="30" rx="15" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="837" y="230" fill="#f59e0b">Local Edge AI</text>
+  </g>
+</svg>

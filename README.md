@@ -1,46 +1,47 @@
-# Awesome-Disconnected-Tactical-Edge-Computing
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Disconnected & Tactical Edge Computing — Air-Gapped Kubernetes, DDIL Operations, Tactical Edge OS & Edge AI" width="100%" />
+</p>
 
-## Top Disconnected & Tactical Edge Computing Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-llueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Disconnected-Tactical-Edge-Computing/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Disconnected-Tactical-Edge-Computing/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Disconnected-Tactical-Edge-Computing?style=flat-square" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🛡️ Awesome Disconnected & Tactical Edge Computing
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Air-Gapped Kubernetes, DDIL (Denied, Degraded, Intermittent, Limited) Operations, Tactical Edge OS, Offline Artifact Packaging & Edge AI Inference*  
+> **Curated List of SaaS/Commercial Platforms & Open-Source GitHub Projects for Air-Gapped Kubernetes, DDIL (Denied, Degraded, Intermittent, Limited) Operations, Tactical Edge OS, Offline Artifact Packaging & Local Edge AI Inference.**
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Disconnected & Tactical Edge Computing**. These tools enable resilient compute, container orchestration, peer-to-peer state synchronization, hardened immutable operating systems, air-gapped DevSecOps packaging, and local AI inference across forward-deployed military hardware, remote industrial sites, vessels, and Denied, Degraded, Intermittent, and Limited (DDIL) network environments.
 
+**Examples** include Microsoft Azure Stack Edge, AWS Snowcone/Snowball Edge, Anduril Lattice OS, Red Hat OpenShift, Palantir Edge AI, Chainguard, SUSE Rancher Prime, Spectro Cloud, Second Front Systems, and Scale Computing.
 
-
-**Examples** include Palantir Tactical Edge Deployments, Anduril, Second Front Systems, Chainguard, Spectro Cloud, Rancher, Red Hat OpenShift, AWS Snowcone, Azure Stack Edge, and Scale Computing (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, lightweight Kubernetes distributions (K3s, MicroK8s, Talos), air-gapped GitOps bundlers (Zarf, Hauler), edge orchestration frameworks (KubeEdge, OpenYurt), and local-first CRDT/mesh sync engines — ideal for defense software engineers, edge architects, SREs, and embedded/IoT systems developers.
-
-
+**Open-source emphasis**: Heavily expanded with major active projects for self-hosting, lightweight Kubernetes distributions (`K3s`, `MicroK8s`, `Talos`, `k0s`), air-gapped GitOps bundlers (`Zarf`, `Hauler`, `Fleet`), edge orchestration frameworks (`KubeEdge`, `OpenYurt`, `Akri`), local-first CRDT/mesh sync engines (`Syncthing`, `Yjs`, `Automerge`), and local Edge AI (`Ollama`, `llama.cpp`) — ideal for defense software engineers, edge architects, SREs, and embedded/IoT systems developers.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **edge computing and tactical/disconnected edge infrastructure market** is estimated at **$25 billion to $31 billion+ in 2026** (with edge AI software alone projected at ~$20.7 billion and growing at >34% CAGR). The sector is **moderately fragmented**: hyperscalers (AWS, Microsoft) and defense primes/unicorns (Palantir, Anduril) dominate large-scale enterprise and government contracts, while specialized Kubernetes, DevSecOps, and immutable OS vendors (Chainguard, Spectro Cloud, SUSE, Red Hat, Second Front, Scale Computing) compete across distinct air-gapped and DDIL niches rather than a single winner-take-all platform.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,138 +56,112 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Second Front Systems (Game Warden)](https://secondfront.com)** | Accredited DevSecOps platform enabling software teams to package, secure, and deploy cloud-native applications into classified, air-gapped, and tactical edge environments. | Custom enterprise/government contracts via AWS Marketplace or Carahsoft (scoped by DoD IL5/FedRAMP High compliance & workload volume) | No self-serve free trial; qualified evaluation environments available upon formal sales/partner scoping | ~$750M–$785M valuation; ~$28M est. annual revenue |
 | **[Scale Computing (SC//Platform)](https://scalecomputing.com)** | Self-healing hyperconverged edge computing and virtualization platform engineered for autonomous operation at remote retail, industrial, and tactical sites without local IT staff. | Software/core subscriptions start at ~$189–$249/core/year; bundled node configurations start at ~$3,300/node/year | No permanent free tier; gated PoC/trial available by request via sales or channel partners | ~$134M–$188M est. valuation; ~$27M est. ARR |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+  High-efficiency open-source LLM inference engine running quantized foundation models locally on edge CPUs and ruggedized GPUs with zero external API dependencies.
 
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
+  Lightweight C/C++ LLM inference engine enabling fast, offline, low-memory AI execution across disconnected tactical hardware.
 
-- **[Zarf (Defense Unicorns)](https://github.com)**  
-
-  Flagship open-source DevSecOps tool built specifically for air-gapped environments to declaratively package container images, Helm charts, Git repos, and manifests into single portable tarballs for disconnected deployment.
-
-
-
-- **[K3s (Rancher / CNCF)](https://github.com)**  
-
-  Lightweight, CNCF-certified Kubernetes distribution packaged as a single <100MB binary with an air-gap image bundle mode, purpose-built for resource-constrained edge and tactical nodes.
-
-
-
-- **[Talos Linux](https://github.com)**  
-
-  Modern, immutable, API-driven open-source Linux OS designed specifically for Kubernetes—eliminating SSH, shell access, and configuration drift on remote edge hardware.
-
-
-
-- **[Kairos](https://github.com)**  
-
-  CNCF open-source immutable Linux meta-distribution transforming standard Ubuntu, Alpine, Rocky, or Debian images into bootable, P2P-mesh-capable edge Kubernetes nodes.
-
-
-
-- **[MicroShift (Red Hat)](https://github.com)**  
-
-  Lightweight open-source Kubernetes distribution optimized for small-form-factor edge devices and field-deployed compute nodes with minimal CPU and memory overhead.
-
-
-
-- **[MicroK8s (Canonical)](https://github.com)**  
-
-  Zero-ops, low-footprint open-source Kubernetes distribution featuring single-command offline side-loading and high-availability clustering for edge appliances.
-
-
-
-- **[KubeEdge](https://github.com)**  
-
-  CNCF graduated open-source system extending native containerized application orchestration to edge hosts, featuring local autonomy and metadata persistence during cloud disconnects.
-
-
-
-- **[OpenYurt](https://github.com)**  
-
-  CNCF open-source edge computing platform originally created at Alibaba that turns standard Kubernetes clusters into edge-capable architectures with autonomous node survival mode.
-
-
-
-- **[Akri](https://github.com)**  
-
-  CNCF open-source Kubernetes resource interface that automatically discovers leaf IoT devices, IP cameras, USB sensors, and OPC-UA equipment at the edge and exposes them to pods.
-
-
-
-- **[Hauler (Rancher Government Solutions)](https://github.com)**  
-
-  Open-source "Airgap Swiss Army Knife" simplifying the collection, verification, and transport of OCI container images, Helm charts, and static files across disconnected boundaries.
-
-
-
-- **[Skopeo](https://github.com)**  
-
-  Essential open-source command-line utility for inspecting, signing, and syncing container images between online registries, local OCI directories, and air-gapped edge registries.
-
-
-
-- **[Zot](https://github.com)**  
-
-  Lightweight, vendor-neutral, OCI-native open-source container image registry written in Go with built-in vulnerability scanning and minimal footprint for disconnected edge nodes.
-
-
-
-- **[Harvester](https://github.com)**  
-
-  Modern open-source Hyperconverged Infrastructure (HCI) solution built on Kubernetes, KubeVirt, and Longhorn providing unified VM and container orchestration on edge bare metal.
-
-
-
-- **[NATS & JetStream](https://github.com)**  
-
-  Ultra-lightweight, high-performance open-source messaging system supporting leaf nodes and store-and-forward JetStream replication across intermittent DDIL edge-to-cloud links.
-
-
-
-- **[Eclipse Zenoh](https://github.com)**  
-
-  Zero-overhead open-source pub/sub, storage, and query protocol written in Rust unifying data in motion and data at rest across microcontrollers, edge robots, and cloud clusters.
-
-
-
-- **[Syncthing](https://github.com)**  
-
+- **[Syncthing](https://github.com/syncthing/syncthing)** [![GitHub stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers)  
   Continuous, decentralized, peer-to-peer open-source file synchronization engine capable of syncing mission datasets and artifacts across local LAN/mesh links with zero internet access.
 
+- **[K3s (Rancher / CNCF)](https://github.com/k3s-io/k3s)** [![GitHub stars](https://img.shields.io/github/stars/k3s-io/k3s?style=social&color=white)](https://github.com/k3s-io/k3s/stargazers)  
+  Lightweight, CNCF-certified Kubernetes distribution packaged as a single <100MB binary with an air-gap image bundle mode, purpose-built for resource-constrained edge and tactical nodes.
 
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  Lightweight open-source endpoint security and SQL telemetry agent capable of auditing disconnected edge nodes offline.
 
-- **[Automerge & Yjs (Local-First CRDT Sync Engines)](https://github.com)**  
+- **[Yjs](https://github.com/yjs/yjs)** [![GitHub stars](https://img.shields.io/github/stars/yjs/yjs?style=social&color=white)](https://github.com/yjs/yjs/stargazers)  
+  High-performance Conflict-Free Replicated Data Type (CRDT) library enabling tactical edge apps to collaborate offline and automatically merge divergent state upon reconnection.
 
-  Open-source Conflict-Free Replicated Data Type (CRDT) libraries enabling tactical edge apps to collaborate offline and automatically merge divergent state without conflicts upon reconnection.
+- **[NATS & JetStream](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+  Ultra-lightweight, high-performance open-source messaging system supporting leaf nodes and store-and-forward JetStream replication across intermittent DDIL edge-to-cloud links.
 
+- **[rqlite](https://github.com/rqlite/rqlite)** [![GitHub stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
+  Lightweight, distributed relational database built on SQLite and Raft consensus for resilient, zero-ops state storage across small edge clusters.
 
+- **[Talos Linux](https://github.com/siderolabs/talos)** [![GitHub stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers)  
+  Modern, immutable, API-driven open-source Linux OS designed specifically for Kubernetes—eliminating SSH, shell access, and configuration drift on remote edge hardware.
 
-- **[Ollama & llama.cpp](https://github.com)**  
+- **[Skopeo](https://github.com/containers/skopeo)** [![GitHub stars](https://img.shields.io/github/stars/containers/skopeo?style=social&color=white)](https://github.com/containers/skopeo/stargazers)  
+  Essential open-source command-line utility for inspecting, signing, and syncing container images between online registries, local OCI directories, and air-gapped edge registries.
 
-  High-efficiency open-source LLM inference engines running quantized foundation models locally on edge CPUs and ruggedized GPUs with zero external API dependencies.
+- **[WasmEdge](https://github.com/WasmEdge/WasmEdge)** [![GitHub stars](https://img.shields.io/github/stars/WasmEdge/WasmEdge?style=social&color=white)](https://github.com/WasmEdge/WasmEdge/stargazers)  
+  Lightweight, high-performance WebAssembly runtime optimized for cloud-native edge computing, IoT, and serverless workloads on resource-constrained devices.
 
+- **[MicroK8s (Canonical)](https://github.com/canonical/microk8s)** [![GitHub stars](https://img.shields.io/github/stars/canonical/microk8s?style=social&color=white)](https://github.com/canonical/microk8s/stargazers)  
+  Zero-ops, low-footprint open-source Kubernetes distribution featuring single-command offline side-loading and high-availability clustering for edge appliances.
 
-
-- **[Meshtastic](https://github.com)**  
-
+- **[Meshtastic](https://github.com/meshtastic/firmware)** [![GitHub stars](https://img.shields.io/github/stars/meshtastic/firmware?style=social&color=white)](https://github.com/meshtastic/firmware/stargazers)  
   Open-source, off-grid LoRa mesh networking firmware providing long-range, low-power encrypted telemetry and GPS data transport in communications-denied terrain.
 
+- **[Longhorn](https://github.com/longhorn/longhorn)** [![GitHub stars](https://img.shields.io/github/stars/longhorn/longhorn?style=social&color=white)](https://github.com/longhorn/longhorn/stargazers)  
+  Cloud-native distributed block storage for Kubernetes designed for resilient, replicated persistent volumes on edge and air-gapped clusters.
 
+- **[KubeEdge](https://github.com/kubeedge/kubeedge)** [![GitHub stars](https://img.shields.io/github/stars/kubeedge/kubeedge?style=social&color=white)](https://github.com/kubeedge/kubeedge/stargazers)  
+  CNCF graduated open-source system extending native containerized application orchestration to edge hosts, featuring local autonomy and metadata persistence during cloud disconnects.
 
-- **[Flatcar Container Linux](https://github.com)**  
+- **[Automerge](https://github.com/automerge/automerge)** [![GitHub stars](https://img.shields.io/github/stars/automerge/automerge?style=social&color=white)](https://github.com/automerge/automerge/stargazers)  
+  Open-source CRDT library for building local-first, offline-capable applications that synchronize state seamlessly when network connectivity returns.
 
+- **[k0s](https://github.com/k0sproject/k0s)** [![GitHub stars](https://img.shields.io/github/stars/k0sproject/k0s?style=social&color=white)](https://github.com/k0sproject/k0s/stargazers)  
+  Zero-friction, single-binary Kubernetes distribution with air-gap bundle support, ideal for edge, IoT, and disconnected deployments.
+
+- **[Harvester](https://github.com/harvester/harvester)** [![GitHub stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers)  
+  Modern open-source Hyperconverged Infrastructure (HCI) solution built on Kubernetes, KubeVirt, and Longhorn providing unified VM and container orchestration on edge bare metal.
+
+- **[LiteFS (Fly.io)](https://github.com/superfly/litefs)** [![GitHub stars](https://img.shields.io/github/stars/superfly/litefs?style=social&color=white)](https://github.com/superfly/litefs/stargazers)  
+  FUSE-based distributed file system that transparently replicates SQLite databases across edge nodes with point-in-time recovery.
+
+- **[Eclipse Zenoh](https://github.com/eclipse-zenoh/zenoh)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-zenoh/zenoh?style=social&color=white)](https://github.com/eclipse-zenoh/zenoh/stargazers)  
+  Zero-overhead open-source pub/sub, storage, and query protocol written in Rust unifying data in motion and data at rest across microcontrollers, edge robots, and cloud clusters.
+
+- **[Zot](https://github.com/project-zot/zot)** [![GitHub stars](https://img.shields.io/github/stars/project-zot/zot?style=social&color=white)](https://github.com/project-zot/zot/stargazers)  
+  Lightweight, vendor-neutral, OCI-native open-source container image registry written in Go with built-in vulnerability scanning and minimal footprint for disconnected edge nodes.
+
+- **[Zarf (Defense Unicorns)](https://github.com/zarf-dev/zarf)** [![GitHub stars](https://img.shields.io/github/stars/zarf-dev/zarf?style=social&color=white)](https://github.com/zarf-dev/zarf/stargazers)  
+  Flagship open-source DevSecOps tool built specifically for air-gapped environments to declaratively package container images, Helm charts, Git repos, and manifests into single portable tarballs for disconnected deployment.
+
+- **[OpenYurt](https://github.com/openyurtio/openyurt)** [![GitHub stars](https://img.shields.io/github/stars/openyurtio/openyurt?style=social&color=white)](https://github.com/openyurtio/openyurt/stargazers)  
+  CNCF open-source edge computing platform originally created at Alibaba that turns standard Kubernetes clusters into edge-capable architectures with autonomous node survival mode.
+
+- **[Kairos](https://github.com/kairos-io/kairos)** [![GitHub stars](https://img.shields.io/github/stars/kairos-io/kairos?style=social&color=white)](https://github.com/kairos-io/kairos/stargazers)  
+  CNCF open-source immutable Linux meta-distribution transforming standard Ubuntu, Alpine, Rocky, or Debian images into bootable, P2P-mesh-capable edge Kubernetes nodes.
+
+- **[Rancher Fleet](https://github.com/rancher/fleet)** [![GitHub stars](https://img.shields.io/github/stars/rancher/fleet?style=social&color=white)](https://github.com/rancher/fleet/stargazers)  
+  GitOps-driven container management and deployment engine designed to manage up to a million Kubernetes clusters across edge and air-gapped environments.
+
+- **[Flatcar Container Linux](https://github.com/flatcar/Flatcar)** [![GitHub stars](https://img.shields.io/github/stars/flatcar/Flatcar?style=social&color=white)](https://github.com/flatcar/Flatcar/stargazers)  
   Community-driven, immutable, minimal Linux OS designed for running containers securely at the edge with atomic A/B partition updates and ignition provisioning.
 
+- **[Akri](https://github.com/project-akri/akri)** [![GitHub stars](https://img.shields.io/github/stars/project-akri/akri?style=social&color=white)](https://github.com/project-akri/akri/stargazers)  
+  CNCF open-source Kubernetes resource interface that automatically discovers leaf IoT devices, IP cameras, USB sensors, and OPC-UA equipment at the edge and exposes them to pods.
 
+- **[MicroShift (Red Hat)](https://github.com/openshift/microshift)** [![GitHub stars](https://img.shields.io/github/stars/openshift/microshift?style=social&color=white)](https://github.com/openshift/microshift/stargazers)  
+  Lightweight open-source Kubernetes distribution optimized for small-form-factor edge devices and field-deployed compute nodes with minimal CPU and memory overhead.
 
-### Additional Strong Open-Source Options
+- **[Hauler (Rancher Government Solutions)](https://github.com/hauler-dev/hauler)** [![GitHub stars](https://img.shields.io/github/stars/hauler-dev/hauler?style=social&color=white)](https://github.com/hauler-dev/hauler/stargazers)  
+  Open-source "Airgap Swiss Army Knife" simplifying the collection, verification, and transport of OCI container images, Helm charts, and static files across disconnected boundaries.
 
+---
 
+## ⭐ Star History
 
-- **[rqlite](https://github.com)** — Lightweight, distributed relational database built on SQLite and Raft consensus for resilient, zero-ops state storage across small edge clusters.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Disconnected-Tactical-Edge-Computing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Disconnected-Tactical-Edge-Computing&type=date&legend=top-left)
 
-- **[LiteFS (Fly.io)](https://github.com)** — FUSE-based distributed file system that transparently replicates SQLite databases across edge nodes with point-in-time recovery.
+---
 
-- **[wazuh-agent / Osquery](https://github.com)** — Lightweight open-source endpoint security and SQL telemetry agent capable of auditing disconnected edge nodes offline.
+## 💖 Support
+
+Thank you for exploring **Awesome Disconnected & Tactical Edge Computing**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your team, SREs, and edge architecture community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance!
