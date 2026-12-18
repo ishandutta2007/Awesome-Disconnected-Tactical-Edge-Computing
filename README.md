@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Edge AI & Tactical Edge Deployments](https://palantir.com)**  
-
-  Mission-critical edge software stack deploying Foundry ontologies, sensor fusion, and AI models onto ruggedized forward-deployed hardware with asynchronous cloud synchronization when connectivity returns.
-
-
-
-- **[Anduril Lattice OS & Tactical Edge Nodes](https://anduril.com)**  
-
-  Autonomous edge command-and-control platform operating across distributed sensors, drones, and ruggedized field nodes in bandwidth-constrained and contested environments.
-
-
-
-- **[Second Front Systems (Game Warden)](https://secondfront.com)**  
-
-  Accredited DevSecOps platform enabling software teams to package, secure, and deploy cloud-native applications into classified, air-gapped, and tactical edge environments.
-
-
-
-- **[Chainguard (Chainguard Images & Enforce)](https://chainguard.dev)**  
-
-  Software supply-chain security platform providing minimal, distroless, zero-CVE hardened container images and cryptographic SLSA attestations ideal for air-gapped edge deployments.
-
-
-
-- **[Spectro Cloud (Palette Edge)](https://spectrocloud.com)**  
-
-  Enterprise Kubernetes management platform built for disconnected edge fleets offering immutable OS + K8s image building, zero-touch onboarding, and local autonomous lifecycle management.
-
-
-
-- **[SUSE Rancher Prime & Edge](https://rancher.com)**  
-
-  Enterprise Kubernetes management suite supporting lightweight edge clusters (K3s/RKE2), SLE Micro immutable OS, and air-gapped Fleet GitOps synchronization.
-
-
-
-- **[Red Hat OpenShift & Red Hat Device Edge](https://redhat.com)**  
-
-  Enterprise Kubernetes platform supporting disconnected registry mirroring, single-node OpenShift (SNO), and MicroShift for resource-constrained tactical edge devices.
-
-
-
-- **[AWS Snowcone & AWS Snowball Edge](https://amazon.com)**  
-
-  Ruggedized, portable edge computing and data transfer appliances running local EC2 instances, AWS IoT Greengrass, and S3-compatible storage in completely disconnected locations.
-
-
-
-- **[Microsoft Azure Stack Edge](https://microsoft.com)**  
-
-  Cloud-managed, ruggedized edge computing appliance with integrated hardware GPU acceleration for running local Kubernetes workloads and AI inference offline.
-
-
-
-- **[Scale Computing (SC//Platform)](https://scalecomputing.com)**  
-
-  Self-healing hyperconverged edge computing and virtualization platform engineered for autonomous operation at remote retail, industrial, and tactical sites without local IT staff.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Microsoft Azure Stack Edge](https://microsoft.com)** | Cloud-managed, ruggedized edge computing appliance with integrated hardware GPU acceleration for running local Kubernetes workloads and AI inference offline. | Starts at ~$399/month (baseline HaaS appliance); Pro GPU models $2,000–$3,000+/month + Azure storage/compute | Azure Free Account: $200 credit for 30 days + 12 months/always-free cloud services (physical appliance requires paid subscription upon shipping) | ~$360B+ annual revenue (quarterly $92.3B; Azure >$100B/yr) |
+| **[AWS Snowcone & AWS Snowball Edge](https://amazon.com)** | Ruggedized, portable edge computing and data transfer appliances running local EC2 instances, AWS IoT Greengrass, and S3-compatible storage in completely disconnected locations. | Snowcone starts at ~$60/job (10 days onsite + shipping); Snowball Edge Storage Optimized starts at ~$1,800/job (up to 100 TB, 15 days onsite) | No permanent free tier; new AWS accounts receive up to $200 promotional credits (Snow family jobs incur service & shipping fees from day 1) | >$100B+ annual AWS revenue |
+| **[Anduril Lattice OS & Tactical Edge Nodes](https://anduril.com)** | Autonomous edge command-and-control platform operating across distributed sensors, drones, and ruggedized field nodes in bandwidth-constrained and contested environments. | Custom enterprise/government contracts only (scoped by sensors, users, and operational area) | Free Lattice Sandbox for authorized developers (isolated SDK/API testing with simulated data; no public operational trial) | ~$61B valuation (Series H, 2026); ~$2.2B–$4.3B est. revenue |
+| **[Red Hat OpenShift & Red Hat Device Edge](https://redhat.com)** | Enterprise Kubernetes platform supporting disconnected registry mirroring, single-node OpenShift (SNO), and MicroShift for resource-constrained tactical edge devices. | OpenShift Kubernetes Engine starts at ~€600–€1,000/core-pair/year; OCP starts at ~€2,600/core-pair/year; Managed (ROSA/ARO) ~$0.171/hr per 4 worker vCPUs | 60-day free software trial (non-production, user pays cloud/infra); Developer Sandbox & OKD are permanently free | >$6B+ annual revenue (acquired by IBM for $34B) |
+| **[Palantir Edge AI & Tactical Edge Deployments](https://palantir.com)** | Mission-critical edge software stack deploying Foundry ontologies, sensor fusion, and AI models onto ruggedized forward-deployed hardware with asynchronous cloud synchronization when connectivity returns. | Custom enterprise contracts only (typically multi-million dollar commitments scoped via Bootcamps) | No self-serve free tier or standard free trial; offers sponsored/low-cost evaluation pilots (AIP Bootcamps) | ~$8.15B revenue guidance (2026) |
+| **[Chainguard (Chainguard Images & Enforce)](https://chainguard.dev)** | Software supply-chain security platform providing minimal, distroless, zero-CVE hardened container images and cryptographic SLSA attestations ideal for air-gapped edge deployments. | Team Plan starts at $500/month; Containers Catalog starts at ~$19,000/year (10-engineer team) | Free-forever Starter Plan: up to 5 users, 5 fixed container images, 100 GB/month image downloads, 50,000 package pulls/month (7-day release cooldown, no CVE SLA) | $3.5B valuation; ~$100M+ ARR (2026) |
+| **[SUSE Rancher Prime & Edge](https://rancher.com)** | Enterprise Kubernetes management suite supporting lightweight edge clusters (K3s/RKE2), SLE Micro immutable OS, and air-gapped Fleet GitOps synchronization. | Entry enterprise bundles start at ~$2,000–$7,500+/year (core-pair/vCPU-pair); SUSE Rancher for AWS starts at ~$168/month base + per-vCPU fee | 30-day free trial (e.g., SUSE Rancher for AWS); Community Rancher is permanently free (no enterprise SLAs, 24x7 support, or SUSE Application Collection) | ~$700M–$1B+ annual revenue (~€1.84B–€2B pre-delisting valuation) |
+| **[Spectro Cloud (Palette Edge)](https://spectrocloud.com)** | Enterprise Kubernetes management platform built for disconnected edge fleets offering immutable OS + K8s image building, zero-touch onboarding, and local autonomous lifecycle management. | ~$40 per kCh (Kilocore Hour) on cloud marketplaces; Edge/Bare Metal priced per physical node; PaletteAI priced per GPU | No permanent free tier or self-serve trial; guided PoC/demo available via sales or cloud marketplaces | $1B valuation (Series D, 2026); ~$10M–$50M+ est. revenue |
+| **[Second Front Systems (Game Warden)](https://secondfront.com)** | Accredited DevSecOps platform enabling software teams to package, secure, and deploy cloud-native applications into classified, air-gapped, and tactical edge environments. | Custom enterprise/government contracts via AWS Marketplace or Carahsoft (scoped by DoD IL5/FedRAMP High compliance & workload volume) | No self-serve free trial; qualified evaluation environments available upon formal sales/partner scoping | ~$750M–$785M valuation; ~$28M est. annual revenue |
+| **[Scale Computing (SC//Platform)](https://scalecomputing.com)** | Self-healing hyperconverged edge computing and virtualization platform engineered for autonomous operation at remote retail, industrial, and tactical sites without local IT staff. | Software/core subscriptions start at ~$189–$249/core/year; bundled node configurations start at ~$3,300/node/year | No permanent free tier; gated PoC/trial available by request via sales or channel partners | ~$134M–$188M est. valuation; ~$27M est. ARR |
 
 
 
